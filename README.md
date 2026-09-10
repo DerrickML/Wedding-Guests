@@ -8,7 +8,7 @@ The persistent datastore is **six separate JSON files on local disk**. Run **one
 
 - Node.js **24 LTS** and a recent pnpm. Node 24 is the active LTS line at the time of implementation; use a supported LTS release from the [official release schedule](https://github.com/nodejs/Release).
 - Persistent local disk with room for the live data, transaction journal and retained snapshots.
-- For production: Ubuntu, Nginx, PM2, a domain and HTTPS. Port 3000 must remain private.
+- For production: Ubuntu, Nginx, PM2, a domain and HTTPS. The chosen application port must remain private.
 - For end-to-end tests: Playwright Chromium (`pnpm exec playwright install chromium`).
 
 ## Local setup
@@ -24,7 +24,7 @@ Set `SESSION_SECRET` in `.env.local` to a random value of at least 32 characters
 node -e "console.log(require('node:crypto').randomBytes(48).toString('base64url'))"
 ```
 
-Keep `APP_ORIGIN=http://localhost:3000` for local development. The exact origin includes the protocol and port and has no trailing slash.
+Choose any free port from 1 to 65535 with `PORT` in `.env.local`; 3000 is only the example default. For local development, keep `APP_ORIGIN` on the same port, such as `PORT=4200` with `APP_ORIGIN=http://localhost:4200`. The exact origin includes the protocol and port and has no trailing slash.
 
 For an empty real installation:
 
@@ -45,7 +45,7 @@ npm run dev
 
 The demo creates 60 fictional invitations, 12 tables, family aliases, VIPs and example arrivals. It generates random `admin` and `usher` passwords and prints them once in your terminal. Optional `DEMO_ADMIN_PASSWORD` and `DEMO_USHER_PASSWORD` environment variables let you choose your own passwords. Demo initialization refuses to replace an existing installation. The `data.example/` directory contains fictional data without usable login credentials; generate demo accounts through the CLI.
 
-Open `http://localhost:3000`. Admins open the reception dashboard; ushers open guest search. Administrators can also switch to the usher view.
+Open `http://localhost:<PORT>` using the value you configured. Admins open the reception dashboard; ushers open guest search. Administrators can also switch to the usher view.
 
 ## Environment
 
@@ -56,7 +56,7 @@ Open `http://localhost:3000`. Admins open the reception dashboard; ushers open g
 | `TRUST_PROXY` | Set `true` only behind the supplied Nginx proxy with the Node port private. Otherwise forwarded IP headers are ignored. |
 | `DATA_DIR` | Absolute persistent data directory; defaults to `./data`. |
 | `BACKUP_DIR` | Absolute snapshot directory; defaults to `./backups`. Keep it outside `DATA_DIR`. |
-| `PORT` | Application port; deployment configuration uses 3000. |
+| `PORT` | Private application listener port, from 1 to 65535. Defaults to 3000 when omitted. Choose any free port and use the same value in Nginx. Shell values override `.env.local` and `.env`. |
 | `NODE_ENV` | `production` on the VPS; set by PM2. |
 | `NEXT_MANUAL_SIG_HANDLE` | PM2 sets this to `true` so shutdown waits for the datastore queue to finish. |
 | `SMTP_HOST`, `SMTP_PORT` | Your delivery provider's SMTP hostname and port. Email verification requires all six SMTP settings. |
@@ -65,7 +65,7 @@ Open `http://localhost:3000`. Admins open the reception dashboard; ushers open g
 | `SMTP_FROM` | One plain, provider-approved sender email address, such as `reception@example.com`. |
 | `ADMIN_EMAIL` | Optional initial administrator recovery email, consumed by `create-admin`. |
 
-Next.js and the CLI read `.env.local` and `.env`, with `.env.local` taking precedence. Never commit environment files. Development can use an ephemeral signing secret if none is configured, which means restarting the server expires its sessions. Configure a persistent secret for dependable testing.
+The app commands, PM2 configuration and CLI read `.env.local` and `.env`, with the shell and then `.env.local` taking precedence. This project loads those files before starting Next.js so `PORT` can control the HTTP listener. Never commit environment files. Development can use an ephemeral signing secret if none is configured, which means restarting the server expires its sessions. Configure a persistent secret for dependable testing.
 
 Production startup requires an explicit `APP_ORIGIN`. HTTPS is required except for `localhost`, `127.0.0.1` and IPv6 loopback, which allow local testing of the production build over HTTP. This exception does not permit an HTTP public hostname or LAN IP.
 
@@ -216,7 +216,7 @@ cp .env.example .env.local
 chmod 600 .env.local
 ```
 
-Edit `.env.local` with a unique production secret, your exact HTTPS `APP_ORIGIN`, `TRUST_PROXY=true` and the absolute `DATA_DIR` and `BACKUP_DIR` shown above. `TRUST_PROXY=true` is appropriate only because the supplied Nginx configuration overwrites the IP header and Node listens on loopback. Do not use demo data for the wedding.
+Edit `.env.local` with a unique production secret, your exact HTTPS `APP_ORIGIN`, a free private `PORT`, `TRUST_PROXY=true` and the absolute `DATA_DIR` and `BACKUP_DIR` shown above. `TRUST_PROXY=true` is appropriate only because the supplied Nginx configuration overwrites the IP header and Node listens on loopback. Do not use demo data for the wedding.
 
 ```bash
 npm run data:init
@@ -233,6 +233,8 @@ pm2 startup
 
 Run the startup command PM2 prints with the requested privileges so the service returns after a VPS reboot. The supplied ecosystem uses `instances: 1` and `exec_mode: 'fork'`, a 30-second shutdown timeout, automatic restart and protected log paths. Do not scale it, use cluster mode, or use zero-downtime overlapping process reloads. Use `pm2 restart wedding-reception` when upgrading.
 
+To change the listener after the first deployment, edit `PORT` in `.env.local`, update the Nginx `proxy_pass` port to match, and run `pm2 restart ecosystem.config.cjs --update-env`. Validate with `pm2 logs wedding-reception`, `sudo nginx -t`, and a request to the public HTTPS address. Keep the selected port bound to loopback and closed in the public firewall.
+
 Set up DNS before obtaining a certificate. First copy `deploy/nginx-bootstrap.conf` to `/etc/nginx/sites-available/wedding-reception`, replacing `reception.example.com` with the real hostname. Enable that temporary HTTP site and issue a webroot certificate:
 
 ```bash
@@ -243,7 +245,7 @@ sudo systemctl reload nginx
 sudo certbot certonly --webroot -w /var/www/html -d reception.example.com
 ```
 
-Replace the temporary site with `deploy/nginx.conf`, replacing every `reception.example.com` with your hostname. Disable the default site if it conflicts. Certificate paths must match the issued certificate.
+Replace the temporary site with `deploy/nginx.conf`, replacing every `reception.example.com` with your hostname and `__APP_PORT__` with the same numeric `PORT` from `.env.local`. Disable the default site if it conflicts. Certificate paths must match the issued certificate. For example, if `PORT=4200`, the upstream line becomes `proxy_pass http://127.0.0.1:4200;`.
 
 ```bash
 sudo nginx -t
@@ -251,7 +253,7 @@ sudo systemctl reload nginx
 sudo certbot renew --dry-run
 ```
 
-The permanent configuration preserves the webroot challenge path for automatic renewal. Configure a Certbot deployment hook to reload Nginx after a successful renewal so it loads the new certificate. Verify renewal with a dry run before the event. Enable only SSH, HTTP and HTTPS in the VPS firewall. Next.js listens on `127.0.0.1:3000`; the public must not reach it directly. Nginx overwrites client IP forwarding headers used by login rate limits, compresses directory responses and explicitly blocks `/data`, `/backups` and dot files.
+The permanent configuration preserves the webroot challenge path for automatic renewal. Configure a Certbot deployment hook to reload Nginx after a successful renewal so it loads the new certificate. Verify renewal with a dry run before the event. Enable only SSH, HTTP and HTTPS in the VPS firewall. Next.js listens on `127.0.0.1:<PORT>`; the public must not reach that port directly. Nginx overwrites client IP forwarding headers used by login rate limits, compresses directory responses and explicitly blocks `/data`, `/backups` and dot files.
 
 Verify the HTTPS login page, secure cookie and blocked paths:
 
