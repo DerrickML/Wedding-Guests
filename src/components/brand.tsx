@@ -1,0 +1,6 @@
+export function BrandMark({ className = '' }: { className?: string }) {
+  return <svg className={className} width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 32C8 25 6 13 12 10c4-2 8 2 8 7 0-5 4-9 8-7 6 3 4 15-8 22Z" stroke="currentColor" strokeWidth="1.5"/><path d="M20 32V17M12 10c-1 8 3 13 8 17M28 10c1 8-3 13-8 17" stroke="currentColor" strokeWidth="1.3"/><path d="M9 30c5 4 17 4 22 0" stroke="currentColor" strokeWidth="1.2"/></svg>;
+}
+export function Botanical({ className = '' }: { className?: string }) {
+  return <svg className={className} width="200" height="240" viewBox="0 0 200 240" fill="none" aria-hidden="true"><g stroke="currentColor" strokeWidth="1.1"><path d="M96 228C84 180 126 103 119 22M105 156C78 140 61 115 50 86M114 117c28-13 42-39 46-62M94 196c30-9 57-29 66-54"/><path d="M114 117c-28-5-37-20-36-37 25 2 38 14 36 37Zm6-47c-26-9-35-25-30-40 24 7 32 19 30 40Zm-1-37c-5-13 0-24 9-30 8 15 4 25-9 30Zm-10 108c17-29 33-33 47-25-11 22-26 28-47 25Zm-12 38c-27-10-39-31-31-48 25 11 33 27 31 48Zm-3 23c-25 0-42-13-46-29 27-1 43 9 46 29Zm19-111c25-7 36-22 32-40-25 7-37 22-32 40ZM69 119c-21-2-34-15-35-32 22 0 34 11 35 32Zm72-34c-4-20 4-36 20-42 7 22-2 35-20 42Zm-24 101c2-24 19-41 37-39-1 23-14 36-37 39Z"/></g></svg>;
+}

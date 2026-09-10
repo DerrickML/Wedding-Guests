@@ -1,0 +1,54 @@
+{
+  "name": "ever-after-reception",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "data:init": "tsx scripts/data-cli.ts init",
+    "demo": "tsx scripts/data-cli.ts demo",
+    "create-admin": "tsx scripts/data-cli.ts create-admin",
+    "validate-data": "tsx scripts/data-cli.ts validate",
+    "backup": "tsx scripts/data-cli.ts backup",
+    "restore": "tsx scripts/data-cli.ts restore"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "exceljs": "4.4.0",
+    "fuse.js": "7.5.0",
+    "idb": "8.0.3",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "nodemailer": "10.0.1",
+    "proper-lockfile": "4.1.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "22.20.1",
+    "@types/nodemailer": "8.0.1",
+    "@types/proper-lockfile": "4.1.4",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.3.4",
+    "fake-indexeddb": "6.2.5",
+    "tailwindcss": "4.3.3",
+    "tsx": "4.23.13",
+    "typescript": "6.0.3",
+    "vitest": "5.0.0"
+  },
+  "type": "module",
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=22"
+  }
+}

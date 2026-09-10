@@ -1,0 +1,983 @@
+[
+  {
+    "id": "G-0001",
+    "name": "Eleanor & William Bennett",
+    "aliases": [
+      "Bennett family",
+      "Dr Eleanor Bennett",
+      "The Bennetts"
+    ],
+    "phone": "***-***-1000",
+    "tableId": "T-01",
+    "partySize": 4,
+    "category": "Bride’s family",
+    "vip": true,
+    "notes": "Please offer a warm welcome and escort to their table.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0002",
+    "name": "James Whitmore",
+    "aliases": [
+      "Whitmore family"
+    ],
+    "phone": "",
+    "tableId": "T-02",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0003",
+    "name": "Charlotte Ashford",
+    "aliases": [
+      "Ashford family"
+    ],
+    "phone": "",
+    "tableId": "T-03",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0004",
+    "name": "Henry Sinclair",
+    "aliases": [
+      "Sinclair family"
+    ],
+    "phone": "***-***-1051",
+    "tableId": "T-04",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0005",
+    "name": "Isabella Hawthorne",
+    "aliases": [
+      "Hawthorne family"
+    ],
+    "phone": "",
+    "tableId": "T-05",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0006",
+    "name": "William Langley",
+    "aliases": [
+      "Langley family",
+      "Dr William Langley"
+    ],
+    "phone": "",
+    "tableId": "T-06",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0007",
+    "name": "Florence Pembroke",
+    "aliases": [
+      "Pembroke family"
+    ],
+    "phone": "***-***-1102",
+    "tableId": "T-07",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0008",
+    "name": "Alexander & Alice Fairfax",
+    "aliases": [
+      "Fairfax family",
+      "The Fairfaxs"
+    ],
+    "phone": "",
+    "tableId": "T-08",
+    "partySize": 4,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0009",
+    "name": "Sophie Hartley",
+    "aliases": [
+      "Hartley family"
+    ],
+    "phone": "",
+    "tableId": "T-09",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0010",
+    "name": "Benjamin Beaumont",
+    "aliases": [
+      "Beaumont family"
+    ],
+    "phone": "***-***-1153",
+    "tableId": "T-10",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0011",
+    "name": "Grace Westwood",
+    "aliases": [
+      "Westwood family",
+      "Dr Grace Westwood"
+    ],
+    "phone": "",
+    "tableId": "T-11",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0012",
+    "name": "Theodore Ellis",
+    "aliases": [
+      "Ellis family"
+    ],
+    "phone": "",
+    "tableId": "T-12",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "Step-free access preferred; use the garden path.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0013",
+    "name": "Alice Whitmore",
+    "aliases": [
+      "Whitmore family"
+    ],
+    "phone": "***-***-1204",
+    "tableId": "T-01",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": true,
+    "notes": "Please offer a warm welcome and escort to their table.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0014",
+    "name": "Frederick Ashford",
+    "aliases": [
+      "Ashford family"
+    ],
+    "phone": "",
+    "tableId": "T-02",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0015",
+    "name": "Harriet & Arthur Sinclair",
+    "aliases": [
+      "Sinclair family",
+      "The Sinclairs"
+    ],
+    "phone": "",
+    "tableId": "T-03",
+    "partySize": 4,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0016",
+    "name": "Samuel Hawthorne",
+    "aliases": [
+      "Hawthorne family",
+      "Dr Samuel Hawthorne"
+    ],
+    "phone": "***-***-1255",
+    "tableId": "T-04",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0017",
+    "name": "Clara Langley",
+    "aliases": [
+      "Langley family"
+    ],
+    "phone": "",
+    "tableId": "T-05",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0018",
+    "name": "Edward Pembroke",
+    "aliases": [
+      "Pembroke family"
+    ],
+    "phone": "",
+    "tableId": "T-06",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0019",
+    "name": "Matilda Fairfax",
+    "aliases": [
+      "Fairfax family"
+    ],
+    "phone": "***-***-1306",
+    "tableId": "T-07",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0020",
+    "name": "Arthur Hartley",
+    "aliases": [
+      "Hartley family"
+    ],
+    "phone": "",
+    "tableId": "T-08",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0021",
+    "name": "Beatrice Beaumont",
+    "aliases": [
+      "Beaumont family",
+      "Dr Beatrice Beaumont"
+    ],
+    "phone": "",
+    "tableId": "T-09",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0022",
+    "name": "Oliver & Rose Westwood",
+    "aliases": [
+      "Westwood family",
+      "The Westwoods"
+    ],
+    "phone": "***-***-1357",
+    "tableId": "T-10",
+    "partySize": 4,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0023",
+    "name": "Emma Ellis",
+    "aliases": [
+      "Ellis family"
+    ],
+    "phone": "",
+    "tableId": "T-11",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "Step-free access preferred; use the garden path.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0024",
+    "name": "Thomas Bennett",
+    "aliases": [
+      "Bennett family"
+    ],
+    "phone": "",
+    "tableId": "T-12",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0025",
+    "name": "Lucy Ashford",
+    "aliases": [
+      "Ashford family"
+    ],
+    "phone": "***-***-1408",
+    "tableId": "T-01",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": true,
+    "notes": "Please offer a warm welcome and escort to their table.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0026",
+    "name": "Daniel Sinclair",
+    "aliases": [
+      "Sinclair family",
+      "Dr Daniel Sinclair"
+    ],
+    "phone": "",
+    "tableId": "T-02",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0027",
+    "name": "Rose Hawthorne",
+    "aliases": [
+      "Hawthorne family"
+    ],
+    "phone": "",
+    "tableId": "T-03",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0028",
+    "name": "Sebastian Langley",
+    "aliases": [
+      "Langley family"
+    ],
+    "phone": "***-***-1459",
+    "tableId": "T-04",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0029",
+    "name": "Evie & Henry Pembroke",
+    "aliases": [
+      "Pembroke family",
+      "The Pembrokes"
+    ],
+    "phone": "",
+    "tableId": "T-05",
+    "partySize": 4,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0030",
+    "name": "George Fairfax",
+    "aliases": [
+      "Fairfax family"
+    ],
+    "phone": "",
+    "tableId": "T-06",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0031",
+    "name": "Eleanor Hartley",
+    "aliases": [
+      "Hartley family",
+      "Dr Eleanor Hartley"
+    ],
+    "phone": "***-***-1510",
+    "tableId": "T-07",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0032",
+    "name": "James Beaumont",
+    "aliases": [
+      "Beaumont family"
+    ],
+    "phone": "",
+    "tableId": "T-08",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0033",
+    "name": "Charlotte Westwood",
+    "aliases": [
+      "Westwood family"
+    ],
+    "phone": "",
+    "tableId": "T-09",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0034",
+    "name": "Henry Ellis",
+    "aliases": [
+      "Ellis family"
+    ],
+    "phone": "***-***-1561",
+    "tableId": "T-10",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "Step-free access preferred; use the garden path.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0035",
+    "name": "Isabella Bennett",
+    "aliases": [
+      "Bennett family"
+    ],
+    "phone": "",
+    "tableId": "T-11",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0036",
+    "name": "William & Grace Whitmore",
+    "aliases": [
+      "Whitmore family",
+      "Dr William Whitmore",
+      "The Whitmores"
+    ],
+    "phone": "",
+    "tableId": "T-12",
+    "partySize": 4,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0037",
+    "name": "Florence Sinclair",
+    "aliases": [
+      "Sinclair family"
+    ],
+    "phone": "***-***-1612",
+    "tableId": "T-01",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": true,
+    "notes": "Please offer a warm welcome and escort to their table.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0038",
+    "name": "Alexander Hawthorne",
+    "aliases": [
+      "Hawthorne family"
+    ],
+    "phone": "",
+    "tableId": "T-02",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0039",
+    "name": "Sophie Langley",
+    "aliases": [
+      "Langley family"
+    ],
+    "phone": "",
+    "tableId": "T-03",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0040",
+    "name": "Benjamin Pembroke",
+    "aliases": [
+      "Pembroke family"
+    ],
+    "phone": "***-***-1663",
+    "tableId": "T-04",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0041",
+    "name": "Grace Fairfax",
+    "aliases": [
+      "Fairfax family",
+      "Dr Grace Fairfax"
+    ],
+    "phone": "",
+    "tableId": "T-05",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0042",
+    "name": "Theodore Hartley",
+    "aliases": [
+      "Hartley family"
+    ],
+    "phone": "",
+    "tableId": "T-06",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0043",
+    "name": "Alice & Edward Beaumont",
+    "aliases": [
+      "Beaumont family",
+      "The Beaumonts"
+    ],
+    "phone": "***-***-1714",
+    "tableId": "T-07",
+    "partySize": 4,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0044",
+    "name": "Frederick Westwood",
+    "aliases": [
+      "Westwood family"
+    ],
+    "phone": "",
+    "tableId": "T-08",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0045",
+    "name": "Harriet Ellis",
+    "aliases": [
+      "Ellis family"
+    ],
+    "phone": "",
+    "tableId": "T-09",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "Step-free access preferred; use the garden path.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0046",
+    "name": "Samuel Bennett",
+    "aliases": [
+      "Bennett family",
+      "Dr Samuel Bennett"
+    ],
+    "phone": "***-***-1765",
+    "tableId": "T-10",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0047",
+    "name": "Clara Whitmore",
+    "aliases": [
+      "Whitmore family"
+    ],
+    "phone": "",
+    "tableId": "T-11",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0048",
+    "name": "Edward Ashford",
+    "aliases": [
+      "Ashford family"
+    ],
+    "phone": "",
+    "tableId": "T-12",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0049",
+    "name": "Matilda Hawthorne",
+    "aliases": [
+      "Hawthorne family"
+    ],
+    "phone": "***-***-1816",
+    "tableId": "T-01",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": true,
+    "notes": "Please offer a warm welcome and escort to their table.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0050",
+    "name": "Arthur & Lucy Langley",
+    "aliases": [
+      "Langley family",
+      "The Langleys"
+    ],
+    "phone": "",
+    "tableId": "T-02",
+    "partySize": 4,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0051",
+    "name": "Beatrice Pembroke",
+    "aliases": [
+      "Pembroke family",
+      "Dr Beatrice Pembroke"
+    ],
+    "phone": "",
+    "tableId": "T-03",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0052",
+    "name": "Oliver Fairfax",
+    "aliases": [
+      "Fairfax family"
+    ],
+    "phone": "***-***-1867",
+    "tableId": "T-04",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0053",
+    "name": "Emma Hartley",
+    "aliases": [
+      "Hartley family"
+    ],
+    "phone": "",
+    "tableId": "T-05",
+    "partySize": 2,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0054",
+    "name": "Thomas Beaumont",
+    "aliases": [
+      "Beaumont family"
+    ],
+    "phone": "",
+    "tableId": "T-06",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0055",
+    "name": "Lucy Westwood",
+    "aliases": [
+      "Westwood family"
+    ],
+    "phone": "***-***-1918",
+    "tableId": "T-07",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0056",
+    "name": "Daniel Ellis",
+    "aliases": [
+      "Ellis family",
+      "Dr Daniel Ellis"
+    ],
+    "phone": "",
+    "tableId": "T-08",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "Step-free access preferred; use the garden path.",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0057",
+    "name": "Rose & James Bennett",
+    "aliases": [
+      "Bennett family",
+      "The Bennetts"
+    ],
+    "phone": "",
+    "tableId": "T-09",
+    "partySize": 4,
+    "category": "Bride’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0058",
+    "name": "Sebastian Whitmore",
+    "aliases": [
+      "Whitmore family"
+    ],
+    "phone": "***-***-1969",
+    "tableId": "T-10",
+    "partySize": 1,
+    "category": "Groom’s family",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0059",
+    "name": "Evie Ashford",
+    "aliases": [
+      "Ashford family"
+    ],
+    "phone": "",
+    "tableId": "T-11",
+    "partySize": 1,
+    "category": "Friends",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  },
+  {
+    "id": "G-0060",
+    "name": "George Sinclair",
+    "aliases": [
+      "Sinclair family"
+    ],
+    "phone": "",
+    "tableId": "T-12",
+    "partySize": 1,
+    "category": "Colleagues",
+    "vip": false,
+    "notes": "",
+    "active": true,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  }
+]

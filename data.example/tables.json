@@ -1,0 +1,110 @@
+[
+  {
+    "id": "T-01",
+    "number": "VIP-1",
+    "name": "The Garden",
+    "capacity": 12,
+    "location": "Garden terrace · near the couple",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-02",
+    "number": "02",
+    "name": "Olive Grove",
+    "capacity": 12,
+    "location": "Garden terrace · near the couple",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-03",
+    "number": "03",
+    "name": "White Rose",
+    "capacity": 12,
+    "location": "Garden terrace · near the couple",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-04",
+    "number": "04",
+    "name": "Magnolia",
+    "capacity": 12,
+    "location": "Garden terrace · near the couple",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-05",
+    "number": "05",
+    "name": "Camellia",
+    "capacity": 12,
+    "location": "Main pavilion · west side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-06",
+    "number": "06",
+    "name": "Jasmine",
+    "capacity": 12,
+    "location": "Main pavilion · west side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-07",
+    "number": "07",
+    "name": "Peony",
+    "capacity": 12,
+    "location": "Main pavilion · west side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-08",
+    "number": "08",
+    "name": "Hydrangea",
+    "capacity": 12,
+    "location": "Main pavilion · west side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-09",
+    "number": "09",
+    "name": "Lily",
+    "capacity": 12,
+    "location": "Main pavilion · east side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-10",
+    "number": "10",
+    "name": "Dahlia",
+    "capacity": 12,
+    "location": "Main pavilion · east side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-11",
+    "number": "11",
+    "name": "Iris",
+    "capacity": 12,
+    "location": "Main pavilion · east side",
+    "notes": "",
+    "active": true
+  },
+  {
+    "id": "T-12",
+    "number": "12",
+    "name": "Lavender",
+    "capacity": 12,
+    "location": "Main pavilion · east side",
+    "notes": "",
+    "active": true
+  }
+]

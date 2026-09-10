@@ -1,0 +1,18 @@
+{
+  "eventName": "The Wedding of Amelia & Oliver",
+  "coupleNames": "Amelia & Oliver",
+  "monogram": "A&O",
+  "accentColor": "#31584e",
+  "welcomeMessage": "Every familiar face makes today more beautiful.",
+  "eventDate": "2026-12-19",
+  "timezone": "Africa/Kampala",
+  "allowPartialPartyCheckIn": true,
+  "allowUsherCheckInReversal": false,
+  "requireReversalReason": true,
+  "allowAdminOverCapacity": false,
+  "showPhoneToUshers": true,
+  "showNotes": true,
+  "backupIntervalMinutes": 15,
+  "backupRetentionCount": 96,
+  "datasetVersion": 1
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "USR-DEMO",
+    "username": "example-usher",
+    "name": "Grace Bennett",
+    "passwordHash": "$2b$12$.....................................................",
+    "role": "usher",
+    "entrance": "Garden entrance",
+    "active": false,
+    "createdAt": "2026-12-19T12:00:00.000Z",
+    "sessionVersion": 0
+  }
+]
