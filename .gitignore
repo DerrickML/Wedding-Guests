@@ -1,8 +1,8 @@
 node_modules/
 .next/
 out/
-data/
-backups/
+/data/
+/backups/
 .env
 .env.*
 !.env.example
