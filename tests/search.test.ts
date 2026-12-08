@@ -1,3 +1,4 @@
+import Fuse from 'fuse.js';
 import { describe, expect, it } from 'vitest';
 import { makeGuestSearch, normalizeSearch } from '../src/lib/search';
 import type { DirectoryGuest } from '../src/lib/client-types';
@@ -32,6 +33,23 @@ describe('instant guest search', () => {
   });
   it('returns no irrelevant results and treats blank input as the directory', () => {
     const search = makeGuestSearch(fixtures); expect(search('zzzznonexistent')).toEqual([]); expect(search('   ')).toEqual(fixtures); expect(search('7740000')).toEqual([]);
+  });
+  it('preserves weighted fuzzy ranking for edited names, aliases, and long queries', () => {
+    const guests = [...fixtures, guest('G-charlton', 'Charlton Whitmore'), guest('G-alexandria', 'Alexandria Catherine Francesca Montgomery Sinclair')];
+    const reference = new Fuse(guests.map(guest => ({
+      guest,
+      name: normalizeSearch(guest.name),
+      keywords: normalizeSearch([...guest.aliases, guest.category].join(' ')),
+    })), {
+      keys: [{ name: 'name', weight: 0.7 }, { name: 'keywords', weight: 0.3 }],
+      threshold: 0.36, ignoreLocation: true, minMatchCharLength: 2,
+    });
+    const search = makeGuestSearch(guests);
+    for (const query of ['Charlote Whitmor', 'Whitmoore family', 'Benjmin Ashfrd', 'Ellie Rooche', 'Alexandria Catherine Francesca Montgomery xxxxxxxxxxxx']) {
+      const expected = reference.search(normalizeSearch(query)).map(match => match.item.guest.id);
+      expect(expected.length).toBeGreaterThan(0);
+      expect(search(query).map(guest => guest.id)).toEqual(expected);
+    }
   });
   it('processes a 5,000-invitation directory within the 100 ms search target', () => {
     const guests = Array.from({ length: 5000 }, (_, index) => guest(`G-${index}`, `${['Charlotte', 'Benjamin', 'Eleanor', 'Alexander', 'Florence'][index % 5]} ${['Whitmore', 'Ashford', 'Bennett', 'Fairfax', 'Sinclair'][Math.floor(index / 5) % 5]} ${index}`, { aliases: [`Family ${index}`, `Dr Guest ${index}`], phone: `077${String(index).padStart(7, '0')}` }));

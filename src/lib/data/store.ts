@@ -226,17 +226,29 @@ export class JsonStore {
   private async snapshot(db: Database, label: string): Promise<BackupInfo> {
     const now = new Date().toISOString(); const id = `${now.replace(/[:.]/g, '-')}-${randomUUID().slice(0, 8)}`;
     const destination = this.backupPath(id); const temporary = path.join(this.backupDir, `.pending-${id}`);
+    let ownsTemporary = false;
     try {
       await fs.mkdir(this.backupDir, { recursive: true, mode: 0o700 });
+      await fs.mkdir(temporary, { mode: 0o700 });
+      ownsTemporary = true;
       await this.writeSnapshot(temporary, DatabaseSchema.parse(db)); await this.load(temporary);
       const sizes = await Promise.all(Object.values(FILES).map(async filename => (await fs.stat(path.join(temporary, filename))).size));
       const info: BackupInfo = { id, createdAt: now, label: label.slice(0, 100), sizeBytes: sizes.reduce((sum, size) => sum + size, 0) };
-      await atomicWriteJson(path.join(temporary, 'manifest.json'), info); await fs.rename(temporary, destination); await syncDirectory(this.backupDir);
+      await atomicWriteJson(path.join(temporary, 'manifest.json'), info);
+      await fs.rename(temporary, destination);
+      ownsTemporary = false;
+      await syncDirectory(this.backupDir);
       await this.prune(db.settings.backupRetentionCount); logEvent('info', 'backup_created', { id, label }); return info;
     } catch (error) { logEvent('error', 'backup_failed', { reason: describeError(error) }); throw new DataError('BACKUP_FAILED', 'The required backup could not be created. No requested data changes were applied.', 503); }
     finally {
-      if (path.dirname(path.resolve(temporary)) !== this.backupDir || !path.basename(temporary).startsWith('.pending-')) throw new DataError('INVALID_BACKUP', 'Refusing to remove an unexpected temporary backup path.', 500);
-      await fs.rm(temporary, { force: true, recursive: true });
+      if (ownsTemporary) {
+        if (path.dirname(path.resolve(temporary)) !== this.backupDir || !path.basename(temporary).startsWith('.pending-')) throw new DataError('INVALID_BACKUP', 'Refusing to remove an unexpected temporary backup path.', 500);
+        try {
+          await fs.rm(temporary, { force: true, recursive: true });
+        } catch (error) {
+          logEvent('warn', 'backup_cleanup_failed', { reason: describeError(error) });
+        }
+      }
     }
   }
   private async listUnlocked(): Promise<BackupInfo[]> {
